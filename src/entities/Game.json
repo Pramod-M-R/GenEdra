@@ -1,0 +1,64 @@
+{
+  "name": "Game",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the educational game"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Subject or topic the game covers"
+    },
+    "description": {
+      "type": "string",
+      "description": "Brief description of what the game teaches"
+    },
+    "game_type": {
+      "type": "string",
+      "enum": [
+        "quiz",
+        "database_design",
+        "flowchart_builder",
+        "concept_matching",
+        "scenario_simulation"
+      ],
+      "description": "Type of educational game"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "beginner",
+        "intermediate",
+        "advanced"
+      ],
+      "default": "beginner",
+      "description": "Difficulty level of the game"
+    },
+    "content": {
+      "type": "object",
+      "description": "Game-specific content and questions"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags for categorizing the game"
+    },
+    "estimated_time": {
+      "type": "number",
+      "description": "Estimated completion time in minutes"
+    },
+    "is_public": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether the game is publicly available"
+    }
+  },
+  "required": [
+    "title",
+    "topic",
+    "game_type"
+  ]
+}

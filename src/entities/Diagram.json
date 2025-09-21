@@ -1,0 +1,41 @@
+{
+  "name": "Diagram",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Title of the diagram"
+    },
+    "source_file_url": {
+      "type": "string",
+      "description": "URL of the original PDF file"
+    },
+    "diagram_type": {
+      "type": "string",
+      "enum": [
+        "flowchart",
+        "lifecycle",
+        "process",
+        "concept_map",
+        "database_schema",
+        "timeline"
+      ],
+      "description": "Type of visual diagram"
+    },
+    "diagram_data": {
+      "type": "object",
+      "description": "Structured data representing the diagram"
+    },
+    "topic": {
+      "type": "string",
+      "description": "Subject or topic the diagram covers"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of tags associated with the diagram"
+      }
+    }
+  }

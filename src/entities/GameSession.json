@@ -1,0 +1,34 @@
+{
+  "name": "GameSession",
+  "type": "object",
+  "properties": {
+    "game_id": {
+      "type": "string",
+      "description": "ID of the game being played"
+    },
+    "score": {
+      "type": "number",
+      "description": "Score achieved in the game session"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the game session was completed"
+    },
+    "time_spent": {
+      "type": "number",
+      "description": "Time spent playing in minutes"
+    },
+    "answers": {
+      "type": "object",
+      "description": "User's answers and progress data"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "Optional feedback from the player"
+    }
+  },
+  "required": [
+    "game_id"
+  ]
+}
